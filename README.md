@@ -62,7 +62,7 @@
 
 ## 🌐 Connect With Me
 
-- GitHub: https://github.com/jatinhub
+- GitHub: https://github.com/JatinSapkal24
 - LinkedIn: linkedin.com/in/jatin-sapkal-4b96a5294
 
 ---
